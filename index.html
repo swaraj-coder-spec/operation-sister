@@ -1,0 +1,660 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>THE SISTER FILES | Jarita's Birthday</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;800&family=Poppins:wght@300;400;600;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+  <div class="background-glow"></div>
+  <div class="top-bar">
+    <span>CLASSIFIED FILE // 10 DEC 2026</span>
+  </div>
+
+  <main class="container">
+
+    <!-- 01 HOME -->
+    <section class="screen active" id="home">
+      <p class="small-label">UNKNOWN SYSTEM DETECTED</p>
+      <h1 class="glitch">THE SISTER<br>FILES</h1>
+      <p class="subtitle">A highly confidential investigation.</p>
+      <p class="terminal">Subject identified: JARITA CHAKRABORTY</p>
+      <button data-next="identity">INITIATE INVESTIGATION →</button>
+    </section>
+
+    <!-- 02 IDENTITY -->
+    <section class="screen" id="identity">
+      <p class="small-label">FILE 001 // IDENTITY</p>
+      <h2>WHO IS THIS CREATURE?</h2>
+      <div class="profile-card">
+        <div class="profile-icon">👹</div>
+        <h3>JARITA CHAKRABORTY</h3>
+        <p>Also known by these legendary names:</p>
+        <div class="aliases">
+          <span>Surpanakha 👹</span>
+          <span>Jharo 🙂‍↔️</span>
+          <span>Hippo 🦛</span>
+          <span>Suar 🐽</span>
+          <span>Kumro potas🫶</span>
+        </div>
+        <p class="note">Warning: Handle with extreme sibling-level caution.</p>
+      </div>
+      <button data-next="scanner">NEXT: SCAN SUBJECT →</button>
+    </section>
+
+    <!-- 03 SCANNER -->
+    <section class="screen" id="scanner">
+      <p class="small-label">FILE 002 // PERSONALITY SCAN</p>
+      <h2>SUBJECT ANALYSIS</h2>
+      <div class="stat"><span>Drama level</span><strong>∞</strong></div>
+      <div class="stat"><span>Attitude</span><strong>9999+</strong></div>
+      <div class="stat"><span>Listening skills</span><strong>0.01%</strong></div>
+      <div class="stat"><span>Food detection</span><strong>100%</strong></div>
+      <p class="note">Scientific accuracy: highly questionable.</p>
+      <button data-next="denial">CONTINUE →</button>
+    </section>
+
+    <!-- 04 YES / NO -->
+    <section class="screen" id="denial">
+      <p class="small-label">FILE 003 // IMPORTANT QUESTION</p>
+      <h2>DO YOU ACCEPT THAT YOU ARE THE DRAMA QUEEN?</h2>
+      <p id="denialText">Choose wisely. The system is watching.</p>
+      <div class="choice-area">
+        <button id="yesBtn">YES, I ACCEPT 😌</button>
+        <button id="noBtn">NO, NEVER 😤</button>
+      </div>
+      <button id="continueAfterChoice" class="hidden" data-next="evidence">FINALLY! CONTINUE →</button>
+    </section>
+
+    <!-- 05 EVIDENCE -->
+    <section class="screen" id="evidence">
+      <p class="small-label">FILE 004 // EVIDENCE ROOM</p>
+      <h2>THE CHARGES AGAINST YOU</h2>
+      <div class="evidence-card">01. Stealing peace of the household.</div>
+      <div class="evidence-card">02. Creating drama without any reason.</div>
+      <div class="evidence-card">03. Acting innocent after causing chaos.</div>
+      <div class="evidence-card">04. Being impossible to ignore.</div>
+      <p>Defendant's response: "Main aisi hi hoon." 🙄</p>
+      <button data-next="interrogation">INTERROGATE SUBJECT →</button>
+    </section>
+
+    <!-- 06 INTERROGATION -->
+    <section class="screen" id="interrogation">
+      <p class="small-label">FILE 005 // INTERROGATION</p>
+      <h2>ANSWER THE QUESTIONS</h2>
+      <div class="question-card">
+        <p>Who is the most intelligent sibling?</p>
+        <button class="quiz-option" data-answer="wrong">Obviously Jarita</button>
+        <button class="quiz-option" data-answer="right">Swaraj 😎</button>
+      </div>
+      <div class="question-card">
+        <p>Who creates more drama?</p>
+        <button class="quiz-option" data-answer="right">Jarita 👹</button>
+        <button class="quiz-option" data-answer="wrong">Nobody</button>
+      </div>
+      <div class="question-card">
+        <p>Who deserves a birthday surprise?</p>
+        <button class="quiz-option" data-answer="right">Jarita ❤️</button>
+        <button class="quiz-option" data-answer="wrong">The neighbour</button>
+      </div>
+      <p id="quizResult"></p>
+      <button data-next="news">END INTERROGATION →</button>
+    </section>
+
+    <!-- 07 NEWS -->
+    <section class="screen" id="news">
+      <p class="small-label">BREAKING NEWS // 10 DECEMBER</p>
+      <h2>🚨 SPECIAL REPORT 🚨</h2>
+      <div class="news-card">
+        <h3>LOCAL GIRL LEVELS UP!</h3>
+        <p>Sources confirm that Jarita Chakraborty has successfully survived another year of annoying her sibling.</p>
+        <p>Authorities are still investigating how.</p>
+      </div>
+      <button data-next="roast">MORE CLASSIFIED INFO →</button>
+    </section>
+
+    <!-- 08 ROAST -->
+    <section class="screen" id="roast">
+      <p class="small-label">FILE 006 // ROAST GENERATOR</p>
+      <h2>GENERATE A ROAST</h2>
+      <div class="roast-box" id="roastText">Press the button. Prepare yourself.</div>
+      <button id="roastBtn">ROAST HER 🔥</button>
+      <button data-next="character">NEXT →</button>
+    </section>
+
+    <!-- 09 CHARACTER -->
+    <section class="screen" id="character">
+      <p class="small-label">FILE 007 // CHARACTER SELECT</p>
+      <h2>CHOOSE JARITA'S FORM</h2>
+      <div class="character-grid">
+        <button class="character-option">😡 Angry Jarita</button>
+        <button class="character-option">🥺 Cute Jarita</button>
+        <button class="character-option">🍕 Hungry Jarita</button>
+        <button class="character-option">🎭 Drama Jarita</button>
+      </div>
+      <p id="characterResult">Select your character.</p>
+      <button data-next="arcade">NEXT →</button>
+    </section>
+
+    <!-- 10 ARCADE -->
+    <section class="screen" id="arcade">
+      <p class="small-label">FILE 008 // MINI GAME</p>
+      <h2>THE CHAOS TEST</h2>
+      <p>Tap the button as many times as possible in 8 seconds!</p>
+      <div class="game-score" id="gameScore">0</div>
+      <p id="gameTimer">Ready?</p>
+      <button id="gameStart">START GAME</button>
+      <button data-next="luck">SKIP GAME →</button>
+    </section>
+
+    <!-- 11 LUCK -->
+    <section class="screen" id="luck">
+      <p class="small-label">FILE 009 // FUTURE PREDICTION</p>
+      <h2>JARITA'S LUCK MACHINE</h2>
+      <div class="luck-box" id="luckText">Your future is loading...</div>
+      <button id="luckBtn">REVEAL MY FATE ✨</button>
+      <button data-next="vault">NEXT →</button>
+    </section>
+
+    <!-- 12 VAULT -->
+    <section class="screen" id="vault">
+      <p class="small-label">FILE 010 // SECRET VAULT</p>
+      <h2>ENTER THE SECRET CODE</h2>
+      <p>Hint: Your birthday date. DD format.</p>
+      <input type="password" id="vaultCode" placeholder="Enter code">
+      <button id="unlockVault">UNLOCK 🔐</button>
+      <p id="vaultMessage"></p>
+      <button id="vaultContinue" class="hidden" data-next="gift">ACCESS GRANTED →</button>
+    </section>
+
+    <!-- 13 GIFT -->
+    <section class="screen" id="gift">
+      <p class="small-label">FILE 011 // UNKNOWN PACKAGE</p>
+      <h2>YOU HAVE A MYSTERY GIFT</h2>
+      <div class="gift-box" id="giftBox">🎁</div>
+      <button id="openGift">OPEN YOUR GIFT</button>
+      <p id="giftMessage"></p>
+      <button data-next="memories">CONTINUE →</button>
+    </section>
+
+    <!-- 14 MEMORIES -->
+<section class="screen" id="memories">
+  <p class="small-label">FILE 012 // MEMORY ARCHIVE</p>
+  <h2>THE PHOTO VAULT</h2>
+  <p>Some memories are too precious to delete.</p>
+
+  <div class="photo-grid">
+    <img src="assets/images/photo 01.jpeg" alt="Jarita Photo 1">
+    <img src="assets/images/photo 02.jpeg" alt="Jarita Photo 2">
+    <img src="assets/images/photo 03.jpeg" alt="Jarita Photo 3">
+    <img src="assets/images/photo 04.jpeg" alt="Jarita Photo 4">
+  </div>
+
+  <button data-next="criminal">
+    OPEN CRIMINAL FILE →
+  </button>
+</section>
+
+<!-- FILE 013: CRIMINAL RECORD -->
+<section class="screen" id="criminal">
+
+  <p class="small-label">FILE 013 // CLASSIFIED DOSSIER</p>
+
+  <h2>THE CRIMINAL RECORD 👹</h2>
+
+  <p class="criminal-warning">
+    ⚠️ CONFIDENTIAL INVESTIGATION REPORT ⚠️
+  </p>
+
+  <div class="criminal-card">
+
+    <div class="wanted-stamp">WANTED</div>
+
+    <div class="criminal-mugshot">
+      <span>👹</span>
+      <p>SUBJECT: JARITA</p>
+    </div>
+
+    <h3>JARITA CHAKRABORTY</h3>
+
+    <p class="criminal-status">
+      STATUS: EXTREMELY DRAMATIC
+    </p>
+
+    <div class="crime-list">
+      <p>🔴 CRIME 01: Stealing food without permission.</p>
+      <p>🔴 CRIME 02: Starting arguments for no reason.</p>
+      <p>🔴 CRIME 03: Disturbing innocent brother Swaraj.</p>
+      <p>🔴 CRIME 04: Excessive drama in public places.</p>
+      <p>🔴 CRIME 05: Being suspiciously annoying.</p>
+    </div>
+
+    <p class="criminal-danger">
+      THREAT LEVEL: MAXIMUM ☠️
+    </p>
+
+  </div>
+
+  <button id="verdictBtn">REVEAL FINAL VERDICT</button>
+
+  <h3 id="verdictText" class="hidden"></h3>
+
+  <button data-next="letters">NEXT →</button>
+
+</section>
+
+    <!-- 15 LETTERS -->
+    <section class="screen" id="letters">
+      <p class="small-label">FILE 013 // SEALED MESSAGES</p>
+      <h2>OPEN WHEN...</h2>
+      <button class="letter-option" data-letter="happy">When you're happy 💖</button>
+      <button class="letter-option" data-letter="sad">When you're sad 🥺</button>
+      <button class="letter-option" data-letter="angry">When you're angry 😤</button>
+      <div id="letterMessage"></div>
+      <button data-next="timeline">NEXT →</button>
+    </section>
+
+    <!-- 16 TIMELINE -->
+<section class="screen" id="timeline">
+
+  <p class="small-label">FILE 015 // CLASSIFIED HISTORY</p>
+
+  <h2>THE SIBLING TIMELINE ⏳</h2>
+
+  <p class="timeline-intro">
+    A documented history of how Jarita became a national headache.
+  </p>
+
+  <div class="timeline-item">
+    <span>👶  THE BEGINNING</span>
+    <h3>THE INNOCENCE ERA</h3>
+    <p>Once upon a time, she was innocent.</p>
+    <small>STATUS: Innocence not found today.</small>
+  </div>
+
+  <div class="timeline-item">
+    <span>😂  THE CHAOS ERA</span>
+    <h3>ARGUMENTS UNLOCKED</h3>
+    <p>Small discussions became international disputes.</p>
+    <small>STATUS: No peace detected.</small>
+  </div>
+
+  <div class="timeline-item">
+    <span>😈  THE DARK ERA</span>
+    <h3>THE ANNOYING PHASE</h3>
+    <p>Stealing food, irritating Swaraj and blaming everyone else.</p>
+    <small>STATUS: Still ongoing.</small>
+  </div>
+
+  <div class="timeline-item">
+    <span>❤️  THE PRESENT</span>
+    <h3>THE UNBREAKABLE BOND</h3>
+    <p>Despite all the fights, she's still an important part of life.</p>
+    <small>STATUS: Permanent membership.</small>
+  </div>
+
+  <h3 class="timeline-ending">
+    TO BE CONTINUED...
+  </h3>
+
+  <button data-next="crash">NEXT →</button>
+
+</section>
+
+    <!-- 17 CRASH -->
+<section class="screen" id="crash">
+
+  <p class="small-label">⚠ SYSTEM ERROR // CRITICAL ⚠</p>
+
+  <h2 class="glitch-text">WAIT... SOMETHING IS MISSING.</h2>
+
+  <div class="crash-box">
+    <p>SCANNING SISTER FILE...</p>
+    <p class="error-line">ERROR 404: REAL FEELINGS NOT FOUND.</p>
+    <p>RETRYING...</p>
+    <p class="error-line">WARNING: TOO MUCH SISTER ATTITUDE DETECTED.</p>
+  </div>
+
+  <p class="crash-message">
+    All the jokes aside, there's one thing this file hasn't told you.
+  </p>
+
+  <p class="crash-secret">
+    Maybe behind all these jokes, there's something genuine.
+  </p>
+
+  <button data-next="birthday">REVEAL THE TRUTH →</button>
+
+</section>
+   <!-- 18 BIRTHDAY -->
+<section class="screen" id="birthday">
+
+  <p class="small-label">MISSION COMPLETE // 10.12.2026</p>
+
+  <p class="birthday-tag">🎉 THE DAY HAS FINALLY ARRIVED 🎉</p>
+
+  <h1 class="birthday-title">
+    HAPPY<br>
+    BIRTHDAY!
+  </h1>
+
+  <h2 class="birthday-name">JARITA! 👹</h2>
+
+  <p class="birthday-date">10 DECEMBER 2026</p>
+
+  <div class="cake">🎂</div>
+
+  <p class="birthday-message">
+    Another year older. Another year more dramatic.
+    And somehow, still our favourite headache. 😂❤️
+  </p>
+
+  <button id="celebrateBtn">MAKE A WISH ✨</button>
+
+  <p id="wishMessage" class="hidden">
+    ✨ WISH REGISTERED. MAY YOUR YEAR BE AMAZING! ✨
+  </p>
+
+  <button data-next="letter">ONE LAST THING →</button>
+
+</section>
+
+    <!-- 19 PERSONAL LETTER -->
+    <section class="screen" id="letter">
+      <p class="small-label">FILE 015 // FROM SWARAJ</p>
+      <h2>A MESSAGE FOR YOU ❤️</h2>
+      
+<div class="personal-letter">
+
+  <p>🚨 ATTENTION JARITA CHAKRABORTY 🚨</p>
+
+  <h3>OFFICIAL NOTICE FROM YOUR BROTHER</h3>
+
+  <p>
+    Dear Surpanakha, Jharo, Hippo, Kumro Potas and all your
+    47 personalities...
+  </p>
+
+  <p>
+    Congratulations! You've successfully survived another year
+    without getting permanently blocked by your own brother.
+    That's an achievement. 🏆
+  </p>
+
+  <p>
+    Honestly, mujhe samajh nahi aata tu itna drama laati kahan se hai.
+    Netflix bhi tere saamne content shortage feel kare. 😭
+  </p>
+
+  <p>
+    Teri harkatein, random arguments, unnecessary attitude
+    aur meri peaceful life barbaad karne ki dedication...
+    truly UNMATCHED. 😂
+  </p>
+
+  <p>
+    BUT WAIT. Serious moment. ⚠️
+  </p>
+
+  <p>
+    Jokes apart, tu irritating zaroor hai, but you're also
+    someone I genuinely don't want to lose from my life.
+    Hum kitna bhi lad lein, at the end of the day,
+    you're my sister. ❤️
+  </p>
+
+  <p>
+    I hope tere saare dreams complete hon, life mein
+    bahut happiness mile, aur tu hamesha aise hi pagal rahe.
+  </p>
+
+  <p>
+    Bas thoda kam irritate kiya kar.
+    Waise impossible hai, I know. 💀
+  </p>
+
+  <p>
+    HAPPY BIRTHDAY, JHARO! 🎂👹
+  </p>
+
+  <p>
+    With unlimited complaints and limited affection,
+    <br>
+    <strong>SWARAJ — Your favourite (and only) brother. ❤️</strong>
+  </p>
+
+  <p>PS: Is letter ko padhne ke baad emotional hone ka koi refund nahi milega. 😂</p>
+
+</div>
+
+      <button data-next="award">NEXT →</button>
+    </section>
+
+    
+<!-- 20 AWARD -->
+<section class="screen" id="award">
+
+  <p class="small-label">⚠️ CLASSIFIED // GHARELU KHATRA REPORT ⚠️</p>
+
+  <h2>THE JARITA AWARDS 2026</h2>
+
+  <p class="award-subtitle">
+    ITNE SAAL IS BALA KO JHELNE KE BAAD...
+  </p>
+
+  <div class="award-card">
+
+    <div class="award-icon">🏆👹</div>
+
+    <p class="award-ribbon">SARKARI TAUR PAR CERTIFIED NAMOONA</p>
+
+    <h3>JARITA CHAKRABORTY</h3>
+
+    <h2>BAKHEDON KI MAHARANI 👑</h2>
+
+    <p class="award-intro">
+      Ghar ki shaanti bhang karne, Swaraj ko pakaane
+      aur bina wajah bakheda khada karne ke
+      asadharan yogdaan ke liye ye samman diya jaata hai.
+    </p>
+
+    <div class="award-achievements">
+
+      <p>🏅 <strong>BEWAJAH DRAMA KI BEST ACTRESS</strong><br>
+      Ek sentence se poora emotional serial bana dene ki kala.</p>
+
+      <p>🏅 <strong>ASURI HASI KI MAHARANI</strong><br>
+      Aisi hasti hai jaise kisi raakshas ko duniya ka sabse khatarnak joke yaad aa gaya ho. 👹</p>
+
+      <p>🏅 <strong>KHANA CHORI AUR MASOOMIYAT DEPARTMENT</strong><br>
+      Khana gayab, saboot gayab, aur madam abhi bhi kehti hain: MAINE NAHI KHAYA! 💀</p>
+
+      <p>🏅 <strong>BEHES KHATAM NA HONE KI WORLD CHAMPION</strong><br>
+      Behes khatam ho jaaye toh bhi madam uska Part 2, Part 3 aur Director's Cut le aati hain.</p>
+
+      <p>🏅 <strong>SWARAJ KI SHAANTI BARBAAD KARNE KA AWARD</strong><br>
+      Ek shaant din ko breaking news banane ki zabardast kala.</p>
+
+      <p>🏅 <strong>DRAMA GENERATOR 3000</strong><br>
+      Bijli ki zaroorat nahi. Sirf attitude se poora ghar hila sakti hain.</p>
+
+      <p>🏅 <strong>47 PERSONALITIES KI MAALIK</strong><br>
+      Surpanakha, Jharo, Hippo, Kumro Potas... aur abhi bhi naye characters launch ho rahe hain.</p>
+
+      <p>🏅 <strong>GHAR KI SABSE WANTED PRAANI</strong><br>
+      Aakhri baar bina wajah bakheda khada karte hue dekhi gayi thi. Kripya saavdhaani bartein.</p>
+
+      <p>🏅 <strong>MUH FULANE KI OLYMPIC GOLD MEDALIST</strong><br>
+      Chhoti si baat par aisa muh banati hain jaise poore desh ne inka apmaan kar diya ho. 😭</p>
+
+      <p>🏅 <strong>OVERACTING KI BRAND AMBASSADOR</strong><br>
+      Normal reaction dena inke sanskaar ke khilaaf hai. Har baat mein full HD expression zaroori hai.</p>
+
+      <p>🏅 <strong>ULTIMATE NAKHREBAAZ OF THE YEAR</strong><br>
+      Ek kaam bolo toh 47 sawaal, 12 bahaane aur 3 emotional speeches free mein milti hain.</p>
+
+      <p>🏅 <strong>BAAT KA BATANGAD BANANE KI EXPERT</strong><br>
+      Machhar ko haathi aur chhoti si baat ko Mahabharat banane ka hunar.</p>
+
+      <p>🏅 <strong>GUSSE KI WALKING TALKING FACTORY</strong><br>
+      Mood kab badlega, kyun badlega aur kis par badlega—NASA bhi predict nahi kar sakta.</p>
+
+      <p>🏅 <strong>SELF-PROCLAIMED MAHARANI AWARD</strong><br>
+      Ghar mein kursi ek ho ya das, hukumat sirf inki chalegi. 👑</p>
+
+      <p>🏅 <strong>SWARAJ KO PAKANE KA LIFETIME ACHIEVEMENT</strong><br>
+      Itne saalon ki mehnat ke baad bhi Swaraj abhi tak haar nahi maana. Asli achievement toh ye hai. 🫡</p>
+
+    </div>
+
+    <div class="special-award">
+      <p>🌟 SPECIAL JURY AWARD 🌟</p>
+      <h2>ASURI HASI INTERNATIONAL CHAMPIONSHIP 👹</h2>
+      <p>
+        Aisi hasi ki aas-paas ke log pehle haste hain,
+        phir sochte hain ki aakhir hua kya hai. 😂
+      </p>
+      <h3>NO COMPETITION. ONLY JARITA.</h3>
+    </div>
+
+    <div class="award-verdict">
+      ⚖️ FINAL COMMITTEE VERDICT ⚖️
+
+      <h2>SAARE ILZAAMAAT SAABIT!</h2>
+
+      <p>
+        SAZA: SWARAJ KI ZINDAGI MEIN UMARBHAR KI MEMBERSHIP.
+        <br>
+        NA MAAFI. NA APPEAL. NA REFUND.
+        100% Pagal,0% Replasable. 👹
+      </p>
+    </div>
+
+    <h3>VALID FOR A LIFETIME ♾️</h3>
+
+    <p class="award-signature">
+      SIGNED BY: SWARAJ
+      <br>
+      DEPARTMENT OF SISTER TOLERANCE
+      <br>
+      (EKLAUTA ZINDA BACHNE WALA)
+    </p>
+
+    <div class="award-seal">
+      OFFICIALLY<br>
+      UNBEARABLE
+    </div>
+
+  </div>
+
+  <button data-next="end">FINAL SCREEN →</button>
+
+</section>
+
+   
+<!-- 21 END: THE GRAND FINALE -->
+<section class="screen" id="end">
+
+  <div class="final-header">
+    <p class="small-label">⚠️ FINAL TRANSMISSION // CLASSIFIED ⚠️</p>
+    <div class="shutdown-status">ALL FILES ANALYSED</div>
+    <p class="final-case">CASE NO. JC-2026 // SUBJECT: JARITA</p>
+  </div>
+
+  <div class="final-main">
+    <div class="final-glow">👹</div>
+
+    <h1 class="glitch end-title">THE END.</h1>
+
+    <h2 class="final-birthday">
+      HAPPY BIRTHDAY,<br>JHARO! 😂❤️
+    </h2>
+
+    <div class="final-verdict">
+      <p>⚖️ OFFICIAL COMMITTEE VERDICT ⚖️</p>
+      <h3>JARITA CHAKRABORTY</h3>
+
+      <div class="verdict-stats">
+        <p>DRAMA LEVEL <strong>MAXIMUM</strong></p>
+        <p>ASURI HASI <strong>UNSTOPPABLE</strong></p>
+        <p>ANNOYANCE <strong>INFINITE</strong></p>
+        <p>SISTER VALUE <strong>PRICELESS ❤️</strong></p>
+      </div>
+
+      <h2>GUILTY OF BEING IRREPLACEABLE.</h2>
+    </div>
+  </div>
+
+  <div class="secret-section">
+    <p class="small-label">🔒 ONE LAST CLASSIFIED FILE</p>
+    <h3>YOU FOUND THE FINAL FILE.</h3>
+
+    <button id="secretBtn">UNLOCK THE SECRET 🤫</button>
+
+    <div id="secretMessage" class="hidden">
+
+      <p class="small-label">🚨 LEAKED INTELLIGENCE REPORT 🚨</p>
+
+      <h2>OPERATION: JHARO KA KAAND 👹</h2>
+      <h3>CONGRATULATIONS, MAHARANI!</h3>
+
+      <p>
+        Aapko officially duniya ki un gine-chune praaniyon
+        mein shaamil kiya jaata hai jinki hasi sunkar
+        bhoot bhi apna ghar badal lete hain. 💀
+      </p>
+
+      <div class="secret-roast">
+        <p>📢 SPECIAL ANNOUNCEMENTS:</p>
+        <p>• Aapka dimaag abhi bhi buffering mein hai.</p>
+        <p>• Aapki harkaton par NASA ne research rok di.</p>
+        <p>• Aapki hasi se 3 bhoot aur 2 dayan resign kar chuke hain.</p>
+        <p>• Aapke nakhron ka bill abhi tak pending hai.</p>
+        <p>• Swaraj ki mental peace ka antim sanskaar ho chuka hai. 💀</p>
+      </div>
+
+      <h2>⚖️ SUPREME COURT KA FAISLA</h2>
+      <h1>JHARO IS A PUBLIC NUISANCE. 😭</h1>
+
+      <p>
+        SAZA: HAR SAAL APNA BIRTHDAY MANANA
+        AUR SWARAJ KO PAKATE REHNA.
+      </p>
+
+      <h2>CASE CLOSED. BHAAG AB CAKE KHA! 🎂</h2>
+      <h3>AUR HAAN, PARTY DENA MAT BHULIYO! 🫶</h3>
+
+    </div>
+  </div>
+
+  <div class="ultimate-exit">
+    <h2>MISSION COMPLETE.</h2>
+    <p>Made with love, madness and unlimited sibling irritation.</p>
+    <p class="signature">— SWARAJ ❤️</p>
+    <p class="end-footer">NO REFUNDS. NO EXCHANGES. NO ESCAPE.</p>
+    <button id="restartBtn">RESTART THE CHAOS ↻</button>
+  </div>
+
+</section>
+
+  </main>
+
+  <footer>
+    <p>THE SISTER FILES © 2026 | CLASSIFIED SIBLING PROPERTY</p>
+  </footer>
+
+  <!-- PHOTO VIEWER -->
+<div id="photoViewer" class="photo-viewer">
+  <span id="closeViewer">&times;</span>
+  <img id="viewerImage" src="" alt="Full size photo">
+</div>
+<script src="script.js"></script>
+</body>
+</html>
